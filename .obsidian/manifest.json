@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-pdf-import",
+  "name": "Obsidian PDF Import",
+  "version": "1.0.0-alpha",
+  "minAppVersion": "0.15.0",
+  "description": "完整的 Obsidian PDF 导入插件，支持自动更新检查",
+  "author": "SmithsClaw",
+  "isDesktopOnly": false,
+  "js": ["main.js"]
+}

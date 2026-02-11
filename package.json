@@ -1,0 +1,26 @@
+{
+  "name": "obsidian-pdf-import",
+  "version": "1.0.0-alpha",
+  "description": "完整的 Obsidian PDF 导入插件，支持自动更新检查",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "package": "node build/package.js",
+    "test": "echo No tests configured"
+  },
+  "keywords": ["obsidian", "plugin", "pdf", "markdown", "import", "converter"],
+  "author": "SmithsClaw",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/obsidian": "latest",
+    "typescript": "^5.0.0",
+    "builtin": "link-module-deno"
+  },
+  "dependencies": {
+    "obsidian": "latest",
+    "crypto-js": "^4.2.0",
+    "axios": "^1.6.0"
+  }
+}

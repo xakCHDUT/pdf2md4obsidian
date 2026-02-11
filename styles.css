@@ -1,0 +1,143 @@
+/* Obsidian PDF Import Plugin Styles */
+
+/* 模态框样式 */
+.pdf-import-modal .modal {
+    min-width: 600px;
+    max-width: 800px;
+}
+
+.pdf-import-modal .modal-content {
+    padding: 20px;
+}
+
+.pdf-import-modal h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: var(--text-normal);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.pdf-import-modal p {
+    margin-bottom: 20px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* 文件列表 */
+.file-list {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    background: var(--background-secondary);
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+.file-item:hover {
+    background: var(--background-modifier-hover);
+}
+
+.file-name {
+    font-weight: 600;
+    color: var(--text-normal);
+    font-size: 16px;
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.file-info {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* 按钮样式 */
+.convert-btn {
+    padding: 8px 16px;
+    background: var(--interactive-accent);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.convert-btn:hover {
+    background: var(--interactive-accent-hover);
+    transform: translateY(-1px);
+}
+
+.convert-btn:active {
+    transform: translateY(0);
+}
+
+.convert-btn.done {
+    background: var(--text-success);
+    cursor: default;
+    pointer-events: none;
+}
+
+/* 模态框底部操作 */
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 20px;
+    border-top: 1px solid var(--background-modifier-border);
+    margin-top: 20px;
+}
+
+/* 通知样式 */
+.update-notice .modal-content {
+    padding: 30px;
+}
+
+.update-notice .awesome-feature {
+    color: var(--text-accent);
+    font-weight: 600;
+    padding: 8px 12px;
+    background: var(--background-secondary);
+    border-left: 4px solid var(--text-accent);
+    margin: 8px 0;
+}
+
+.update-notice .update-icon {
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* 响应式调整 */
+@media (max-width: 600px) {
+    .pdf-import-modal .modal {
+        min-width: 100%;
+        max-width: 100%;
+        border-radius: 0;
+    }
+    
+    .file-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .file-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+}

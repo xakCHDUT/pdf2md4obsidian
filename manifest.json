@@ -1,0 +1,12 @@
+{
+  "name": "obsidian-pdf-import",
+  "id": "obsidian-pdf-import",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "从 Obsidian vault 中扫描 PDF 文件并转换为 Markdown",
+  "author": "SmithsClaw",
+  "isDesktopOnly": false,
+  "js": [
+    "main.ts"
+  ]
+}
